@@ -1,0 +1,183 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build">
+  <PropertyGroup>
+    <ProjectGuid>{2A6218D7-C0AD-42E1-A0EE-64DDA59E00C6}</ProjectGuid>
+    <TargetFrameworkProfile />
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>BayiPortali</RootNamespace>
+    <AssemblyName>BayiPortali</AssemblyName>
+    <NoWarn>1591</NoWarn>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <RANOREX_BIN_PATH Condition=" '$(RANOREX_BIN_PATH)' == '' ">$([MSBuild]::GetRegistryValueFromView('HKEY_LOCAL_MACHINE\SOFTWARE\Ranorex\Studio', 'InstallDir', null, RegistryView.Registry64, RegistryView.Registry32))\Bin</RANOREX_BIN_PATH>
+    <projectdefaultrepository>30090a4f-0c67-40b0-a4e7-e5f321a6da7a</projectdefaultrepository>
+    <RanorexTargetsPath>$(RANOREX_BIN_PATH)\Ranorex.MSBuild.Targets</RanorexTargetsPath>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Platform)' == 'x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <Prefer32Bit>True</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>$(OutputPath)\$(AssemblyName).xml</DocumentationFile>
+    <DebugSymbols>True</DebugSymbols>
+    <DebugType>Full</DebugType>
+    <Optimize>False</Optimize>
+    <CheckForOverflowUnderflow>True</CheckForOverflowUnderflow>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>$(OutputPath)\$(AssemblyName).xml</DocumentationFile>
+    <DebugSymbols>False</DebugSymbols>
+    <DebugType>None</DebugType>
+    <Optimize>True</Optimize>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+    <DefineConstants>TRACE</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Ranorex.Bootstrapper">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Core">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Core.Resolver">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Cef">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.ChromeWeb">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Delphi">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.FirefoxWeb">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Flex" />
+    <Reference Include="Ranorex.Plugin.Java" />
+    <Reference Include="Ranorex.Plugin.Mobile" />
+    <Reference Include="Ranorex.Plugin.Msaa" />
+    <Reference Include="Ranorex.Plugin.Office" />
+    <Reference Include="Ranorex.Plugin.Qt" />
+    <Reference Include="Ranorex.Plugin.RawText" />
+    <Reference Include="Ranorex.Plugin.Sap" />
+    <Reference Include="Ranorex.Plugin.Uia" />
+    <Reference Include="Ranorex.Plugin.Web" />
+    <Reference Include="Ranorex.Plugin.WebDriver" />
+    <Reference Include="Ranorex.Plugin.Win32" />
+    <Reference Include="Ranorex.Plugin.WinForms" />
+    <Reference Include="Ranorex.Plugin.WinForms.Core" />
+    <Reference Include="Ranorex.Plugin.Wpf" />
+    <Reference Include="Ranorex.Plugin.Wpf.Core" />
+    <Reference Include="System" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AssemblyInfo.cs">
+      <id>1cdbb26e-93f8-4ef6-a451-7f24acae1069</id>
+    </Compile>
+    <Compile Include="Program.cs">
+      <id>9819c041-983b-46c0-a5fd-c454fb63152e</id>
+    </Compile>
+    <Compile Include="Shared\OrderSummaryCalculator.cs">
+      <id>7bd1b99e-c7f4-4a54-a439-6b3210132964</id>
+    </Compile>
+    <Compile Include="Shared\PortalUi.cs">
+      <id>7b041607-df47-48e0-ae4e-6ad0676d16ef</id>
+    </Compile>
+    <Compile Include="Shared\TestRunState.cs">
+      <id>84986d71-5126-4b10-aedd-0b5039a51a45</id>
+    </Compile>
+    <Compile Include="Shared\TurkishMoney.cs">
+      <id>89cdc66e-4f61-47f3-a0dd-4dec4636fc9f</id>
+    </Compile>
+    <Compile Include="Modules\AddToCart.cs">
+      <id>a84ad8d7-ad6a-461e-a10e-504f61f1d5ec</id>
+    </Compile>
+    <Compile Include="Modules\CatalogSearch.cs">
+      <id>c597ffbe-d3f7-4ae3-a9a7-fde91917d6a2</id>
+    </Compile>
+    <Compile Include="Modules\CloseBrowser.cs">
+      <id>533b2091-ba66-4440-a75e-eff81531b56b</id>
+    </Compile>
+    <Compile Include="Modules\Login.cs">
+      <id>9d0c214d-d3c8-47ca-ac4e-7e31b74960f5</id>
+    </Compile>
+    <Compile Include="Modules\Logout.cs">
+      <id>9a9f804b-6cf8-4a70-aa88-144e9c351b44</id>
+    </Compile>
+    <Compile Include="Modules\OpenBrowser.cs">
+      <id>ec2d9149-c6d8-48f1-a9a5-ccaa744e3df8</id>
+    </Compile>
+    <Compile Include="Modules\OpenCartPage.cs">
+      <id>ed926275-b6d3-47a0-a154-d9777b536b40</id>
+    </Compile>
+    <Compile Include="Modules\RemoveTestProduct.cs">
+      <id>7d3c60ec-b5d5-4f83-a33d-0168c9f52e48</id>
+    </Compile>
+    <Compile Include="Modules\UpdateCartQuantity.cs">
+      <id>3ba287a2-e76c-45e5-ade1-e0a56d2df994</id>
+    </Compile>
+    <Compile Include="Modules\ValidateOrderSummary.cs">
+      <id>1c53306a-f062-4d3a-aaf7-81c0354844da</id>
+    </Compile>
+    <Compile Include="Modules\VerifyCartIsEmpty.cs">
+      <id>40fdbcc3-6fee-45ef-a311-ca138b53c5ee</id>
+    </Compile>
+    <Compile Include="BayiPortaliRepository.cs">
+      <BoundTo>30090a4f-0c67-40b0-a4e7-e5f321a6da7a</BoundTo>
+      <DependentUpon>BayiPortaliRepository.rxrep</DependentUpon>
+      <RepositoryCode>true</RepositoryCode>
+      <id>92cd052c-2423-4fd0-a1c2-2ba40a69343a</id>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config">
+      <id>79df5702-5b3f-470b-af0e-e7a5069758f5</id>
+    </None>
+    <None Include="BayiPortaliRepository.rximg">
+      <BoundTo>30090a4f-0c67-40b0-a4e7-e5f321a6da7a</BoundTo>
+      <DependentUpon>BayiPortaliRepository.rxrep</DependentUpon>
+      <imageblob>true</imageblob>
+      <id>bfbb9de6-8973-40b3-a849-aad66772dd36</id>
+    </None>
+    <None Include="BayiPortaliRepository.rxrep">
+      <id>30090a4f-0c67-40b0-a4e7-e5f321a6da7a</id>
+      <repoid>c08674fe-7ab4-4fe6-a9bb-2b76c485e813</repoid>
+      <reporootid>84e2f206-0ba4-454d-a083-ba92b7f7da7f</reporootid>
+    </None>
+    <Content Include="TC_HES_003_quantities.csv">
+      <Link>TC_HES_003_quantities.csv</Link>
+      <BoundTo>7c6e5adb-b1e6-4c14-a0f6-eeca8a5817c9</BoundTo>
+      <DependentUpon>BayiPortali.rxtst</DependentUpon>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <id>5a0d15a8-7d13-4507-bfd1-e620f37443ce</id>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="BayiPortali.rxtmg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      <id>ef035352-42e9-49a4-ad63-1c962dee3a45</id>
+    </Content>
+    <Content Include="BayiPortali.rxtst">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      <id>7c6e5adb-b1e6-4c14-a0f6-eeca8a5817c9</id>
+    </Content>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(RanorexTargetsPath)" Condition="Exists('$(RanorexTargetsPath)')" />
+</Project>

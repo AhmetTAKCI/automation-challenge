@@ -1,0 +1,4 @@
+Step;Quantity;ExpectedLineTotal;ExpectedSubtotal;ExpectedTierDiscount;ExpectedNet;ExpectedVat;ExpectedTotal
+Adim 3 - 49 kasa (indirim yok);49;21168.00;21168.00;0.00;21168.00;4233.60;25401.60
+Adim 4 - 50 kasa (%5 indirim);50;21600.00;21600.00;-1080.00;20520.00;4104.00;24624.00
+Adim 5 - tekrar 49 kasa (indirim kalkar);49;21168.00;21168.00;0.00;21168.00;4233.60;25401.60

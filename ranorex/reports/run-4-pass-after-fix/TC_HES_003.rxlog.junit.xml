@@ -1,0 +1,201 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<testsuite
+	name="BayiPortali"
+	tests="1"
+	failures="0"
+	errors="0"
+	time="82"
+	skipped="0"
+	timestamp="2026-12-23T10:27:24"
+	hostname="DESKTOP-F8L0Q5H">
+	<testcase
+		name="TC_HES_003_TierDiscount"
+		time="82"
+		classname="BayiPortali">
+		<properties>
+			<property
+				name="test_id"
+				value="5c610c61-f517-420a-ac3c-5faee921b2f1" />
+		</properties>
+		<system-out><![CDATA[---[Success] Giriş sonrası dashboard açılmalı. URL: https://51.20.162.251/dashboard---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\Login.cs
+--------------------------------------------------------------------------------------
+---[Success] Dashboard'da Ürünler menüsü görünür olmalı.---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\Login.cs
+-----------------------------------------------------------
+---[Success] Ön koşul: sepet boş (rozet 0)---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\VerifyCartIsEmpty.cs
+---------------------------------------------
+---[Success] Doğru ürün görünür: SKU FRH-KOLA-330K---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\CatalogSearch.cs
+-----------------------------------------------------
+---[Success] Kasa fiyatı - beklenen 432,00 ₺, ekranda 432,00 ₺---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\CatalogSearch.cs
+-----------------------------------------------------------------
+---[Success] Sepet rozeti 1 gösterir---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\AddToCart.cs
+---------------------------------------
+---[Success] Ürün kartında sepet adedi---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\AddToCart.cs
+-----------------------------------------
+---[Success] Sepet sayfası açıldı---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\OpenCartPage.cs
+------------------------------------
+---[Success] [Adim 3 - 49 kasa (indirim yok)] Veri: satır tutarı - tabloda 21.168,00 ₺, bağımsız hesapta 21.168,00 ₺---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\ValidateOrderSummary.cs
+-----------------------------------------------------------------------------------------------------------------------
+---[Success] [Adim 3 - 49 kasa (indirim yok)] Veri: ara toplam - tabloda 21.168,00 ₺, bağımsız hesapta 21.168,00 ₺---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\ValidateOrderSummary.cs
+---------------------------------------------------------------------------------------------------------------------
+---[Success] [Adim 3 - 49 kasa (indirim yok)] Veri: kademeli indirim - tabloda 0,00 ₺, bağımsız hesapta 0,00 ₺---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\ValidateOrderSummary.cs
+-----------------------------------------------------------------------------------------------------------------
+---[Success] [Adim 3 - 49 kasa (indirim yok)] Veri: net tutar - tabloda 21.168,00 ₺, bağımsız hesapta 21.168,00 ₺---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\ValidateOrderSummary.cs
+--------------------------------------------------------------------------------------------------------------------
+---[Success] [Adim 3 - 49 kasa (indirim yok)] Veri: KDV - tabloda 4.233,60 ₺, bağımsız hesapta 4.233,60 ₺---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\ValidateOrderSummary.cs
+------------------------------------------------------------------------------------------------------------
+---[Success] [Adim 3 - 49 kasa (indirim yok)] Veri: genel toplam - tabloda 25.401,60 ₺, bağımsız hesapta 25.401,60 ₺---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\ValidateOrderSummary.cs
+-----------------------------------------------------------------------------------------------------------------------
+---[Success] [Adim 3 - 49 kasa (indirim yok)] Kasa adedi---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\ValidateOrderSummary.cs
+-----------------------------------------------------------
+---[Success] [Adim 3 - 49 kasa (indirim yok)] Kasa fiyatı - beklenen 432,00 ₺, ekranda 432,00 ₺---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\ValidateOrderSummary.cs
+--------------------------------------------------------------------------------------------------
+---[Success] [Adim 3 - 49 kasa (indirim yok)] Satır tutarı - beklenen 21.168,00 ₺, ekranda 21.168,00 ₺---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\ValidateOrderSummary.cs
+---------------------------------------------------------------------------------------------------------
+---[Success] [Adim 3 - 49 kasa (indirim yok)] Ara toplam - beklenen 21.168,00 ₺, ekranda 21.168,00 ₺---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\ValidateOrderSummary.cs
+-------------------------------------------------------------------------------------------------------
+---[Success] [Adim 3 - 49 kasa (indirim yok)] Kademeli indirim - beklenen 0,00 ₺, ekranda 0,00 ₺---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\ValidateOrderSummary.cs
+---------------------------------------------------------------------------------------------------
+---[Success] [Adim 3 - 49 kasa (indirim yok)] Net tutar - beklenen 21.168,00 ₺, ekranda 21.168,00 ₺---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\ValidateOrderSummary.cs
+------------------------------------------------------------------------------------------------------
+---[Success] [Adim 3 - 49 kasa (indirim yok)] KDV (%20) - beklenen 4.233,60 ₺, ekranda 4.233,60 ₺---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\ValidateOrderSummary.cs
+----------------------------------------------------------------------------------------------------
+---[Success] [Adim 3 - 49 kasa (indirim yok)] Genel toplam - beklenen 25.401,60 ₺, ekranda 25.401,60 ₺---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\ValidateOrderSummary.cs
+---------------------------------------------------------------------------------------------------------
+---[Success] [Adim 3 - 49 kasa (indirim yok)] İpucu görünmeli: '1 kasa daha ekleyin, %5 kademeli indirim kazanın.'. Ekranda: '1 kasa daha ekleyin, %5 kademeli indirim kazanın. Su kategorisindeki ürünler hesaba katılmaz.'---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\ValidateOrderSummary.cs
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+---[Success] [Adim 4 - 50 kasa (%5 indirim)] Veri: satır tutarı - tabloda 21.600,00 ₺, bağımsız hesapta 21.600,00 ₺---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\ValidateOrderSummary.cs
+----------------------------------------------------------------------------------------------------------------------
+---[Success] [Adim 4 - 50 kasa (%5 indirim)] Veri: ara toplam - tabloda 21.600,00 ₺, bağımsız hesapta 21.600,00 ₺---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\ValidateOrderSummary.cs
+--------------------------------------------------------------------------------------------------------------------
+---[Success] [Adim 4 - 50 kasa (%5 indirim)] Veri: kademeli indirim - tabloda -1.080,00 ₺, bağımsız hesapta -1.080,00 ₺---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\ValidateOrderSummary.cs
+--------------------------------------------------------------------------------------------------------------------------
+---[Success] [Adim 4 - 50 kasa (%5 indirim)] Veri: net tutar - tabloda 20.520,00 ₺, bağımsız hesapta 20.520,00 ₺---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\ValidateOrderSummary.cs
+-------------------------------------------------------------------------------------------------------------------
+---[Success] [Adim 4 - 50 kasa (%5 indirim)] Veri: KDV - tabloda 4.104,00 ₺, bağımsız hesapta 4.104,00 ₺---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\ValidateOrderSummary.cs
+-----------------------------------------------------------------------------------------------------------
+---[Success] [Adim 4 - 50 kasa (%5 indirim)] Veri: genel toplam - tabloda 24.624,00 ₺, bağımsız hesapta 24.624,00 ₺---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\ValidateOrderSummary.cs
+----------------------------------------------------------------------------------------------------------------------
+---[Success] [Adim 4 - 50 kasa (%5 indirim)] Kasa adedi---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\ValidateOrderSummary.cs
+----------------------------------------------------------
+---[Success] [Adim 4 - 50 kasa (%5 indirim)] Kasa fiyatı - beklenen 432,00 ₺, ekranda 432,00 ₺---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\ValidateOrderSummary.cs
+-------------------------------------------------------------------------------------------------
+---[Success] [Adim 4 - 50 kasa (%5 indirim)] Satır tutarı - beklenen 21.600,00 ₺, ekranda 21.600,00 ₺---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\ValidateOrderSummary.cs
+--------------------------------------------------------------------------------------------------------
+---[Success] [Adim 4 - 50 kasa (%5 indirim)] Ara toplam - beklenen 21.600,00 ₺, ekranda 21.600,00 ₺---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\ValidateOrderSummary.cs
+------------------------------------------------------------------------------------------------------
+---[Success] [Adim 4 - 50 kasa (%5 indirim)] Kademeli indirim - beklenen -1.080,00 ₺, ekranda -1.080,00 ₺---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\ValidateOrderSummary.cs
+------------------------------------------------------------------------------------------------------------
+---[Success] [Adim 4 - 50 kasa (%5 indirim)] Net tutar - beklenen 20.520,00 ₺, ekranda 20.520,00 ₺---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\ValidateOrderSummary.cs
+-----------------------------------------------------------------------------------------------------
+---[Success] [Adim 4 - 50 kasa (%5 indirim)] KDV (%20) - beklenen 4.104,00 ₺, ekranda 4.104,00 ₺---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\ValidateOrderSummary.cs
+---------------------------------------------------------------------------------------------------
+---[Success] [Adim 4 - 50 kasa (%5 indirim)] Genel toplam - beklenen 24.624,00 ₺, ekranda 24.624,00 ₺---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\ValidateOrderSummary.cs
+--------------------------------------------------------------------------------------------------------
+---[Success] [Adim 4 - 50 kasa (%5 indirim)] İpucu görünmeli: '50 kasa daha ekleyin, %8 kademeli indirim kazanın.'. Ekranda: '50 kasa daha ekleyin, %8 kademeli indirim kazanın. Su kategorisindeki ürünler hesaba katılmaz.'---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\ValidateOrderSummary.cs
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+---[Success] [Adim 4 - 50 kasa (%5 indirim)] Uygulanan kademe için ipucu kalkmalı ('%5 kademeli indirim kazanın' görünmemeli). Ekranda: '50 kasa daha ekleyin, %8 kademeli indirim kazanın. Su kategorisindeki ürünler hesaba katılmaz.'---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\ValidateOrderSummary.cs
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+---[Success] [Adim 5 - tekrar 49 kasa (indirim kalkar)] Veri: satır tutarı - tabloda 21.168,00 ₺, bağımsız hesapta 21.168,00 ₺---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\ValidateOrderSummary.cs
+---------------------------------------------------------------------------------------------------------------------------------
+---[Success] [Adim 5 - tekrar 49 kasa (indirim kalkar)] Veri: ara toplam - tabloda 21.168,00 ₺, bağımsız hesapta 21.168,00 ₺---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\ValidateOrderSummary.cs
+-------------------------------------------------------------------------------------------------------------------------------
+---[Success] [Adim 5 - tekrar 49 kasa (indirim kalkar)] Veri: kademeli indirim - tabloda 0,00 ₺, bağımsız hesapta 0,00 ₺---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\ValidateOrderSummary.cs
+---------------------------------------------------------------------------------------------------------------------------
+---[Success] [Adim 5 - tekrar 49 kasa (indirim kalkar)] Veri: net tutar - tabloda 21.168,00 ₺, bağımsız hesapta 21.168,00 ₺---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\ValidateOrderSummary.cs
+------------------------------------------------------------------------------------------------------------------------------
+---[Success] [Adim 5 - tekrar 49 kasa (indirim kalkar)] Veri: KDV - tabloda 4.233,60 ₺, bağımsız hesapta 4.233,60 ₺---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\ValidateOrderSummary.cs
+----------------------------------------------------------------------------------------------------------------------
+---[Success] [Adim 5 - tekrar 49 kasa (indirim kalkar)] Veri: genel toplam - tabloda 25.401,60 ₺, bağımsız hesapta 25.401,60 ₺---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\ValidateOrderSummary.cs
+---------------------------------------------------------------------------------------------------------------------------------
+---[Success] [Adim 5 - tekrar 49 kasa (indirim kalkar)] Kasa adedi---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\ValidateOrderSummary.cs
+---------------------------------------------------------------------
+---[Success] [Adim 5 - tekrar 49 kasa (indirim kalkar)] Kasa fiyatı - beklenen 432,00 ₺, ekranda 432,00 ₺---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\ValidateOrderSummary.cs
+------------------------------------------------------------------------------------------------------------
+---[Success] [Adim 5 - tekrar 49 kasa (indirim kalkar)] Satır tutarı - beklenen 21.168,00 ₺, ekranda 21.168,00 ₺---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\ValidateOrderSummary.cs
+-------------------------------------------------------------------------------------------------------------------
+---[Success] [Adim 5 - tekrar 49 kasa (indirim kalkar)] Ara toplam - beklenen 21.168,00 ₺, ekranda 21.168,00 ₺---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\ValidateOrderSummary.cs
+-----------------------------------------------------------------------------------------------------------------
+---[Success] [Adim 5 - tekrar 49 kasa (indirim kalkar)] Kademeli indirim - beklenen 0,00 ₺, ekranda 0,00 ₺---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\ValidateOrderSummary.cs
+-------------------------------------------------------------------------------------------------------------
+---[Success] [Adim 5 - tekrar 49 kasa (indirim kalkar)] Net tutar - beklenen 21.168,00 ₺, ekranda 21.168,00 ₺---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\ValidateOrderSummary.cs
+----------------------------------------------------------------------------------------------------------------
+---[Success] [Adim 5 - tekrar 49 kasa (indirim kalkar)] KDV (%20) - beklenen 4.233,60 ₺, ekranda 4.233,60 ₺---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\ValidateOrderSummary.cs
+--------------------------------------------------------------------------------------------------------------
+---[Success] [Adim 5 - tekrar 49 kasa (indirim kalkar)] Genel toplam - beklenen 25.401,60 ₺, ekranda 25.401,60 ₺---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\ValidateOrderSummary.cs
+-------------------------------------------------------------------------------------------------------------------
+---[Success] [Adim 5 - tekrar 49 kasa (indirim kalkar)] İpucu görünmeli: '1 kasa daha ekleyin, %5 kademeli indirim kazanın.'. Ekranda: '1 kasa daha ekleyin, %5 kademeli indirim kazanın. Su kategorisindeki ürünler hesaba katılmaz.'---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\ValidateOrderSummary.cs
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+---[Success] Test ürünü sepette kalmadı: FRH-KOLA-330K---
+	[type] repoitem
+	[path] /dom[@domain='51.20.162.251']//tr[@data-sku='FRH-KOLA-330K']
+	[itempath] .//tr[@data-sku=$ProductSku]
+	[fullname] BayiPortaliRepository.Portal.Cart.CartRow.Self
+	[id] d0323ea35e994f88a5b14ba01f3472b5
+	[timeout] 60000
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\RemoveTestProduct.cs
+	[failedStep] descendant-or-self::tr[@data-sku=$ProductSku]
+	[bestPathPrefix] /dom[@domain='51.20.162.251']
+---------------------------------------------------------
+---[Success] Sepet başlangıç durumuna (boş) döndü---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\RemoveTestProduct.cs
+----------------------------------------------------
+---[Success] Çıkış yapıldı; giriş ekranı açık---
+	[codefile] C:\Users\ahmettakci\Desktop\automation-challenge\ranorex\BayiPortali\Modules\Logout.cs
+------------------------------------------------
+]]></system-out>
+	</testcase>
+</testsuite>

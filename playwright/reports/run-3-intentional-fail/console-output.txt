@@ -1,0 +1,48 @@
+﻿
+Running 1 test using 1 worker
+
+  x  1 [chromium] › tests\cart.spec.ts:13:1 › TC-WEB-01: ürün ekleme, sepeti düzenleme ve sipariş tamamlama (6.4s)
+
+
+  1) [chromium] › tests\cart.spec.ts:13:1 › TC-WEB-01: ürün ekleme, sepeti düzenleme ve sipariş tamamlama › 2. Backpack ve Bike Light sepete eklenir → rozet 2 gösterir 
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator:  getByTestId('shopping-cart-badge')
+    Expected: "3"
+    Received: "2"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveText" getByTestId('shopping-cart-badge') with timeout 5000ms
+      - waiting for getByTestId('shopping-cart-badge')
+        14 × locator resolved to <span class="shopping_cart_badge" data-test="shopping-cart-badge">2</span>
+           - unexpected value "2"
+
+
+      36 |     await productsPage.addToCart(products.bikeLight);
+      37 |
+    > 38 |     await expect(productsPage.cart.count).toHaveText('3'); // GEÇİCİ: bilerek bozuldu (fail kanıtı)
+         |                                           ^
+      39 |   });
+      40 |
+      41 |   await test.step('3. Sepette iki ürün ve fiyatları doğrulanır; Bike Light kaldırılır → yalnız Backpack, rozet 1', async () => {
+        at C:\Users\ahmettakci\Desktop\test_otomasyon\playwright\tests\cart.spec.ts:38:43
+        at C:\Users\ahmettakci\Desktop\test_otomasyon\playwright\tests\cart.spec.ts:31:3
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\cart-TC-WEB-01-ürün-ekleme-ec7dd-enleme-ve-sipariş-tamamlama-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\cart-TC-WEB-01-ürün-ekleme-ec7dd-enleme-ve-sipariş-tamamlama-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\cart-TC-WEB-01-ürün-ekleme-ec7dd-enleme-ve-sipariş-tamamlama-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\cart-TC-WEB-01-ürün-ekleme-ec7dd-enleme-ve-sipariş-tamamlama-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\cart.spec.ts:13:1 › TC-WEB-01: ürün ekleme, sepeti düzenleme ve sipariş tamamlama 

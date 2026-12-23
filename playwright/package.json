@@ -1,0 +1,19 @@
+{
+  "name": "playwright-saucedemo",
+  "version": "1.0.0",
+  "description": "TC-WEB-01 SauceDemo sepet ve sipariş tamamlama testi (Playwright Test + Page Object Model)",
+  "private": true,
+  "scripts": {
+    "test": "playwright test tests/cart.spec.ts --project=chromium",
+    "test:headed": "playwright test tests/cart.spec.ts --project=chromium --headed",
+    "report": "playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12"
+  }
+}

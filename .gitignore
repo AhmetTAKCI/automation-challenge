@@ -1,0 +1,28 @@
+# Bağımlılıklar ve geçici test çıktıları (teslim edilen raporlar playwright/reports/ ve ranorex/reports/ altında)
+node_modules/
+playwright/test-results/
+playwright/playwright-report/
+playwright/blob-report/
+
+# MCP oturum logları ve geçici snapshot'lar (kalıcı kanıtlar evidence/ klasörlerinde)
+.playwright-mcp/
+
+# Ranorex derleme çıktıları ve kullanıcıya özel dosyalar
+ranorex/**/bin/
+ranorex/**/obj/
+*.rxsln.user
+*.suo
+.vs/
+
+# Kişisel çalışma notları (teslim edilmez)
+OGRENME_NOTLARI.md
+
+# Gizli bilgiler
+.env
+*.key
+*.rxuser
+*.csproj.user
+*.rxtst.user
+*.rxlog.data/
+*.pref
+*.lnk
